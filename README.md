@@ -107,4 +107,10 @@ Find My status bits are read the way [AirGuard](https://github.com/seemoo-lab/Ai
 
 ## Licence
 
-Déjà is released under the [MIT License](LICENSE).
+Copyright (C) 2026 yeetfactory.
+
+Déjà is open source, under the [GNU General Public License v3.0](LICENSE). You can use, change and share it. If you share a changed version, share its source code under the same licence.
+
+Versions up to 0.0.3 came out under the MIT License. Its notice still applies to that code, and is kept in [third_party/Deja-MIT.txt](third_party/Deja-MIT.txt).
+
+The licence doesn't cover the Déjà name or logo.
